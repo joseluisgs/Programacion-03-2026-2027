@@ -27,7 +27,7 @@ UD03. Almacenamiento estático y cadenas. 1DAW. Curso 2026-2027.
 
 ## Presentaciones
 
-- Presentación PDF ([tema claro](presentaciones/ud03-almacenamiento-cadenas-claro.pdf), [tema oscuro](presentaciones/ud03-almacenamiento-cadenas-oscuro.pdf))
+- Presentación PDF ([tema claro](presentaciones/UD03-claro.pdf), [tema oscuro](presentaciones/UD03-oscuro.pdf))
 
 ## Resultados de aprendizaje y criterios de evaluación
 

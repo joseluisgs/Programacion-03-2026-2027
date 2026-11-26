@@ -35,6 +35,9 @@ TestResults/
 /docs/
 /ejemplos/
 
+# Evaluación (nunca se sube a git)
+/evaluacion/
+
 # Presentaciones
 *.pptx
 *.pdf
